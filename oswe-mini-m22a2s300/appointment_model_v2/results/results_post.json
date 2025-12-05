@@ -1,0 +1,11 @@
+{
+  "failures": 0,
+  "total_tests": 7,
+  "metrics": {
+    "retries": 0,
+    "successes": 1,
+    "failures": 0
+  },
+  "outbox_count": 1,
+  "appointments": 1
+}

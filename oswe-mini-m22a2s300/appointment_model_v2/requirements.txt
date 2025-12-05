@@ -1,0 +1,4 @@
+pytest
+requests
+tenacity  # for retry helpers
+pytest-timeout

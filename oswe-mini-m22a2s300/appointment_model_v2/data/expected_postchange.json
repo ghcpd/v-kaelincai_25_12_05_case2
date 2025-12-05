@@ -1,0 +1,7 @@
+{
+  "appt-normal-1": {"status": "confirmed"},
+  "appt-transient-failure": {"status": "confirmed"},
+  "appt-idempotent": {"status": "confirmed"},
+  "appt-downstream-fail": {"status": "failed", "compensated": true},
+  "appt-timeout": {"status": "confirmed"}
+}

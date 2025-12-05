@@ -1,0 +1,7 @@
+{
+  "post": {
+    "total_tests": 7,
+    "failures": 0
+  },
+  "notes": "Add real load test metrics during canary to fill p50/p95 and error counts."
+}
