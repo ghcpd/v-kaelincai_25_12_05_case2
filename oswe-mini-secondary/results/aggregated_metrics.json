@@ -1,0 +1,5 @@
+{
+  "legacy": {"tests_run": 8, "passed": 7, "failed": 1, "duration_seconds": 1.45},
+  "v2": {"tests_run": 6, "passed": 6, "failed": 0, "duration_seconds": 0.63},
+  "metrics": {"pre_pass_rate": 87.5, "post_pass_rate": 100.0}
+}

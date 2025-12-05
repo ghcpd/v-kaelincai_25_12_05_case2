@@ -1,0 +1,1 @@
+Example structured logs will be created here when tests run.
