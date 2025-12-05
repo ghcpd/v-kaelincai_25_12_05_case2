@@ -1,0 +1,84 @@
+{
+  "Springfield": {
+    "city": "Springfield",
+    "daily_forecasts": [
+      {
+        "date": "2025-12-05",
+        "temperature": null,
+        "condition": "unknown",
+        "humidity": 0
+      },
+      {
+        "date": "2025-12-06",
+        "temperature": null,
+        "condition": "unknown", 
+        "humidity": 0
+      },
+      {
+        "date": "2025-12-07",
+        "temperature": 18,
+        "condition": "cloudy",
+        "humidity": 65
+      },
+      {
+        "date": "2025-12-08",
+        "temperature": 19,
+        "condition": "rainy",
+        "humidity": 80
+      },
+      {
+        "date": "2025-12-09",
+        "temperature": 17,
+        "condition": "cloudy",
+        "humidity": 70
+      }
+    ]
+  },
+  "NewYork": {
+    "city": "NewYork",
+    "daily_forecasts": [
+      {
+        "date": "2025-12-05",
+        "temperature": 5,
+        "condition": "snowy",
+        "humidity": 85
+      },
+      {
+        "date": "2025-12-06",
+        "temperature": 3,
+        "condition": "snowy",
+        "humidity": 90
+      },
+      {
+        "date": "2025-12-07",
+        "temperature": 4,
+        "condition": "cloudy",
+        "humidity": 75
+      },
+      {
+        "date": "2025-12-08",
+        "temperature": 6,
+        "condition": "sunny",
+        "humidity": 60
+      },
+      {
+        "date": "2025-12-09",
+        "temperature": 7,
+        "condition": "sunny",
+        "humidity": 55
+      },
+      {
+        "date": "2025-12-10",
+        "temperature": 8,
+        "condition": "sunny",
+        "humidity": 50
+      },
+      {
+        "date": "2025-12-11",
+        "temperature": 9,
+        "condition": "partly_cloudy",
+        "humidity": 52
+      }
+    ]
+  }
+}
