@@ -1,0 +1,58 @@
+{
+  "NewYork": {
+    "behaviour": "ok",
+    "delay": 0,
+    "response": {
+      "city": "NewYork",
+      "daily_forecasts": [
+        {"date": "2025-12-05", "temperature": 20, "condition": "sunny", "humidity": 50},
+        {"date": "2025-12-06", "temperature": 21, "condition": "sunny", "humidity": 50},
+        {"date": "2025-12-07", "temperature": 22, "condition": "cloudy", "humidity": 55},
+        {"date": "2025-12-08", "temperature": 23, "condition": "rain", "humidity": 70},
+        {"date": "2025-12-09", "temperature": 19, "condition": "windy", "humidity": 40},
+        {"date": "2025-12-10", "temperature": 18, "condition": "sunny", "humidity": 45},
+        {"date": "2025-12-11", "temperature": 17, "condition": "cloudy", "humidity": 60}
+      ]
+    }
+  },
+  "Springfield": {
+    "behaviour": "ok",
+    "delay": 0,
+    "response": {
+      "city": "Springfield",
+      "daily_forecasts": [
+        {"date": "2025-12-05", "temperature": null, "condition": "unknown", "humidity": 0},
+        {"date": "2025-12-06", "temperature": null, "condition": "unknown", "humidity": 0},
+        {"date": "2025-12-07", "temperature": 18, "condition": "cloudy", "humidity": 65},
+        {"date": "2025-12-08", "temperature": 19, "condition": "rainy", "humidity": 80},
+        {"date": "2025-12-09", "temperature": 17, "condition": "cloudy", "humidity": 70}
+      ]
+    }
+  },
+  "ShortDays": {
+    "behaviour": "ok",
+    "delay": 0,
+    "response": {
+      "city": "ShortDays",
+      "daily_forecasts": [
+        {"date": "2025-12-05", "temperature": 15, "condition": "cloudy", "humidity": 65},
+        {"date": "2025-12-06", "temperature": 16, "condition": "rainy", "humidity": 70}
+      ]
+    }
+  },
+  "Delayed": {
+    "behaviour": "ok",
+    "delay": 0.6,
+    "response": {
+      "city": "Delayed",
+      "daily_forecasts": [
+        {"date": "2025-12-05", "temperature": 12, "condition": "slow", "humidity": 55}
+      ]
+    }
+  },
+  "FlakyTransient": {
+    "behaviour": "fail_transient",
+    "delay": 0.1,
+    "response": null
+  }
+}
