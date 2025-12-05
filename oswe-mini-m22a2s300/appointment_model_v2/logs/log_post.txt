@@ -1,0 +1,121 @@
+Post-change logs will be captured here.{"event": "provider_call_start", "ts": 1764903788.7795956, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903789.483364, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x1a32a7d15b0 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903789.4880395, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903790.1967447, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x1a32a7be690 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903790.2082696, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764903790.510943, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764903790.5163534, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764903790.819133, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764903821.704974, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903822.4078739, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x29e28a7d5b0 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903822.4105291, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903823.113695, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x29e28a6e690 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903823.119246, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903823.1214871, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903823.1250913, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903823.1265645, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764903823.130504, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903823.131901, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903823.134529, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764903823.437178, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764903823.4429588, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764903823.7457664, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764903843.4491625, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903844.1519516, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3", "error": "RetryError[<Future at 0x1d9058a96e0 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903844.155968, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903844.8603184, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3", "error": "RetryError[<Future at 0x1d90589a690 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903844.8622527, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3"}}
+{"event": "circuit_opened", "ts": 1764903845.56616, "payload": {"provider": "prov-3", "open_until": 1764903850.5661533}}
+{"event": "provider_call_failed", "ts": 1764903845.5686126, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3", "error": "RetryError[<Future at 0x1d9059105f0 state=finished raised RuntimeError>]"}}
+{"event": "circuit_block", "ts": 1764903845.5701003, "payload": {"id": "appt-downstream-fail-blocked", "provider": "prov-3"}}
+{"event": "circuit_block", "ts": 1764903845.5725727, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_start", "ts": 1764903845.5749083, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903845.5760763, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903845.5788317, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903845.5801303, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764903845.582192, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903845.5830898, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903845.5857131, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764903845.888292, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764903845.8921666, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764903846.195403, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764903855.759334, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903856.4624016, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3", "error": "RetryError[<Future at 0x179fa975810 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903856.4660668, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903857.169317, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3", "error": "RetryError[<Future at 0x179fa96a690 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903857.1707113, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3"}}
+{"event": "circuit_opened", "ts": 1764903857.8746333, "payload": {"provider": "prov-3", "open_until": 1764903862.8746266}}
+{"event": "provider_call_failed", "ts": 1764903857.8786385, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3", "error": "RetryError[<Future at 0x179fa9e05f0 state=finished raised RuntimeError>]"}}
+{"event": "circuit_block", "ts": 1764903857.8821683, "payload": {"id": "appt-downstream-fail-blocked", "provider": "prov-3"}}
+{"event": "provider_call_start", "ts": 1764903857.8861122, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903858.5893502, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x179fa8ab410 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903858.5938373, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903858.5950587, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903858.5978978, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903858.5988517, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764903858.6012406, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903858.60228, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903858.6042628, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764903858.906923, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764903858.915259, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764903859.2185829, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764903868.272327, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903868.9752805, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3", "error": "RetryError[<Future at 0x20d84379810 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903868.979163, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903869.6841366, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3", "error": "RetryError[<Future at 0x20d84362580 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903869.6878178, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3"}}
+{"event": "circuit_opened", "ts": 1764903870.3922286, "payload": {"provider": "prov-3", "open_until": 1764903875.3922217}}
+{"event": "provider_call_failed", "ts": 1764903870.3936124, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3", "error": "RetryError[<Future at 0x20d843cc500 state=finished raised RuntimeError>]"}}
+{"event": "circuit_block", "ts": 1764903870.394474, "payload": {"id": "appt-downstream-fail-blocked", "provider": "prov-3"}}
+{"event": "provider_call_start", "ts": 1764903870.3969097, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764903871.0996118, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x20d842e7290 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764903871.10435, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903871.1055634, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903871.1076562, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903871.108656, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764903871.1114023, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764903871.1136696, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764903871.1166248, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764903871.4190965, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764903871.422022, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764903871.7246687, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764904044.4111412, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904045.1143835, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3", "error": "RetryError[<Future at 0x1d6a18f9810 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904045.119079, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904045.8245273, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3", "error": "RetryError[<Future at 0x1d6a18e2690 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904045.8278737, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3"}}
+{"event": "circuit_opened", "ts": 1764904046.531547, "payload": {"provider": "prov-3", "open_until": 1764904051.5315452}}
+{"event": "provider_call_failed", "ts": 1764904046.5328221, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3", "error": "RetryError[<Future at 0x1d6a19545f0 state=finished raised RuntimeError>]"}}
+{"event": "circuit_block", "ts": 1764904046.5338354, "payload": {"id": "appt-downstream-fail-blocked", "provider": "prov-3"}}
+{"event": "provider_call_start", "ts": 1764904046.5360847, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904047.239005, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x1d6a1867350 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904047.2434568, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904047.2444043, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764904047.2471178, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904047.2482574, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764904047.2507658, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904047.2517107, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764904047.2538893, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764904047.555891, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764904047.5614986, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764904047.863736, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764904138.739608, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904138.7405734, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
+{"event": "provider_call_start", "ts": 1764904138.7438505, "payload": {"id": "key-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904138.7448502, "payload": {"id": "key-1", "provider": "prov-1", "external_id": "ext-appt-idempotent"}}
+{"event": "provider_call_start", "ts": 1764904138.7483616, "payload": {"id": "appt-transient-failure", "provider": "prov-2"}}
+{"event": "provider_call_success", "ts": 1764904139.0503705, "payload": {"id": "appt-transient-failure", "provider": "prov-2", "external_id": "ext-appt-transient-failure"}}
+{"event": "provider_call_start", "ts": 1764904139.0577178, "payload": {"id": "appt-downstream-fail", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904139.7609515, "payload": {"id": "appt-downstream-fail", "provider": "prov-3", "error": "RetryError[<Future at 0x26cbb81d750 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904139.769759, "payload": {"id": "appt-timeout", "provider": "prov-5"}}
+{"event": "provider_call_success", "ts": 1764904140.0726783, "payload": {"id": "appt-timeout", "provider": "prov-5", "external_id": "ext-appt-timeout"}}
+{"event": "provider_call_start", "ts": 1764904140.0768821, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904140.7791708, "payload": {"id": "appt-downstream-fail-0", "provider": "prov-3", "error": "RetryError[<Future at 0x26cbb789f10 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904140.7809193, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3"}}
+{"event": "provider_call_failed", "ts": 1764904141.4847653, "payload": {"id": "appt-downstream-fail-1", "provider": "prov-3", "error": "RetryError[<Future at 0x26cbb8691d0 state=finished raised RuntimeError>]"}}
+{"event": "provider_call_start", "ts": 1764904141.488393, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3"}}
+{"event": "circuit_opened", "ts": 1764904142.193216, "payload": {"provider": "prov-3", "open_until": 1764904147.1932087}}
+{"event": "provider_call_failed", "ts": 1764904142.1972082, "payload": {"id": "appt-downstream-fail-2", "provider": "prov-3", "error": "RetryError[<Future at 0x26cbb84d350 state=finished raised RuntimeError>]"}}
+{"event": "circuit_block", "ts": 1764904142.2003999, "payload": {"id": "appt-downstream-fail-blocked", "provider": "prov-3"}}
+{"event": "provider_call_start", "ts": 1764904142.2067904, "payload": {"id": "appt-normal-1", "provider": "prov-1"}}
+{"event": "provider_call_success", "ts": 1764904142.2092927, "payload": {"id": "appt-normal-1", "provider": "prov-1", "external_id": "ext-appt-normal-1"}}
