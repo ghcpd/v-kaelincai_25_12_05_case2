@@ -1,0 +1,7 @@
+[
+  {"case": "happy_path", "user_id": "user-1", "when_ts": 1760000000000},
+  {"case": "idempotent_repeat", "user_id": "user-2", "when_ts": 1760000001000},
+  {"case": "downstream_delay", "user_id": "user-3", "when_ts": 1760000002000},
+  {"case": "downstream_fail", "user_id": "user-4", "when_ts": 1760000003000},
+  {"case": "concurrent", "user_id": "user-5", "when_ts": 1760000004000}
+]
