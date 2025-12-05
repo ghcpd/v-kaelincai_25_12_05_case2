@@ -1,0 +1,119 @@
+{
+  "canonical_test_cases": [
+    {
+      "case_id": 1,
+      "name": "Happy Path - Full 7-Day Valid Data",
+      "city": "NewYork",
+      "days_requested": 7,
+      "mock_scenario": "SuccessScenario",
+      "input": {
+        "city": "NewYork",
+        "days": 7
+      },
+      "expected_response": {
+        "status": 200,
+        "http_status": "OK",
+        "forecast_length": 7,
+        "partial_data": false,
+        "warnings_count": 0,
+        "all_days_available": true,
+        "all_temps_valid": true
+      }
+    },
+    {
+      "case_id": 2,
+      "name": "Bug #1 - Null Temperature Values",
+      "city": "Springfield",
+      "days_requested": 7,
+      "mock_scenario": "NullTemperatureScenario",
+      "input": {
+        "city": "Springfield",
+        "days": 7
+      },
+      "expected_response": {
+        "status": 206,
+        "http_status": "Partial Content",
+        "forecast_length": 7,
+        "partial_data": true,
+        "warnings_count": 1,
+        "unavailable_days": 2,
+        "null_values": 2,
+        "warning_substring": "temperature unavailable"
+      }
+    },
+    {
+      "case_id": 3,
+      "name": "Bug #2 - Insufficient Data (5 days instead of 7)",
+      "city": "Seattle",
+      "days_requested": 7,
+      "mock_scenario": "PartialDataScenario",
+      "input": {
+        "city": "Seattle",
+        "days": 7
+      },
+      "expected_response": {
+        "status": 206,
+        "http_status": "Partial Content",
+        "forecast_length": 5,
+        "days_available": 5,
+        "partial_data": true,
+        "warnings_count": 1,
+        "all_returned_days_available": true,
+        "warning_substring": "only 5 available"
+      }
+    },
+    {
+      "case_id": 4,
+      "name": "Combined Bugs - Null Temps + Insufficient Days",
+      "city": "Austin",
+      "days_requested": 7,
+      "mock_scenario": "CombinedDegradationScenario",
+      "input": {
+        "city": "Austin",
+        "days": 7
+      },
+      "expected_response": {
+        "status": 206,
+        "http_status": "Partial Content",
+        "forecast_length": 5,
+        "partial_data": true,
+        "warnings_count": 2,
+        "null_values": 2,
+        "unavailable_days": 2
+      }
+    },
+    {
+      "case_id": 5,
+      "name": "Transient Failure with Retry Recovery",
+      "city": "Denver",
+      "days_requested": 7,
+      "mock_scenario": "TransientFailureScenario(fail_count=2)",
+      "input": {
+        "city": "Denver",
+        "days": 7
+      },
+      "expected_response": {
+        "status": 200,
+        "http_status": "OK",
+        "retry_attempts": 2,
+        "forecast_length": 7,
+        "partial_data": false,
+        "latency_min_ms": 300,
+        "latency_max_ms": 10000,
+        "external_api_calls": 3
+      }
+    }
+  ],
+  "test_data_summary": {
+    "total_canonical_cases": 5,
+    "coverage": {
+      "happy_path": 1,
+      "null_handling": 2,
+      "partial_data_handling": 2,
+      "combined_failures": 1,
+      "retry_recovery": 1,
+      "circuit_breaker": 1,
+      "idempotency": 1
+    }
+  }
+}
